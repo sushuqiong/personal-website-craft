@@ -2,13 +2,13 @@
 
 # 🌌 Deep-Space Lab · Personal Website Skill
 
-**From v1 to v62 — a complete build & iteration log of a zero-framework personal website**
+**From v1 to v87 — a complete build & iteration log of a zero-framework personal website**
 
 Design principles, animation system, verification methodology, and **13 real pitfalls** (the most valuable part)
 
 [![Website](https://img.shields.io/badge/live-sushuqiong.github.io-16a34a?style=for-the-badge)](https://sushuqiong.github.io/)
 [![Stack](https://img.shields.io/badge/stack-vanilla%20HTML%2FCSS%2FJS-0ea5e9?style=for-the-badge)](#stack)
-[![Iterations](https://img.shields.io/badge/iterations-v1%20%E2%86%92%20v62-f59e0b?style=for-the-badge)](#pitfalls)
+[![Iterations](https://img.shields.io/badge/iterations-v1%20%E2%86%92%20v87-f59e0b?style=for-the-badge)](#pitfalls)
 [![License](https://img.shields.io/badge/license-MIT-16a34a?style=for-the-badge)](LICENSE)
 
 [中文](README.md) · [**English**](README.en.md)
@@ -22,7 +22,7 @@ Design principles, animation system, verification methodology, and **13 real pit
 ## What this is
 
 A reproducible reference for building a personal website that looks **designed**, not just functional —
-the full iteration log of [sushuqiong.github.io](https://sushuqiong.github.io/) from v1 to v62.
+the full iteration log of [sushuqiong.github.io](https://sushuqiong.github.io/) from v1 to v87.
 
 It answers three questions:
 

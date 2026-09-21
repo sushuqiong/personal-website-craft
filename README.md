@@ -2,14 +2,14 @@
 
 # 🌌 深空实验室 · 个人网站构建 Skill
 
-**从 v1 到 v62 —— 一个纯原生 HTML/CSS/JS 个人网站的完整构建与迭代实录**
+**从 v1 到 v87 —— 一个纯原生 HTML/CSS/JS 个人网站的完整构建与迭代实录**
 
 包含设计定论、动效体系、验证方法论，以及**十几个真实踩过的坑**（这才是省时间的地方）
 
 [![Website](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E7%AB%99%E7%82%B9-sushuqiong.github.io-16a34a?style=for-the-badge)](https://sushuqiong.github.io/)
 [![Stack](https://img.shields.io/badge/stack-%E9%9B%B6%E6%A1%86%E6%9E%B6%20%E5%8E%9F%E7%94%9F%20HTML%2FCSS%2FJS-0ea5e9?style=for-the-badge)](#-技术栈)
 [![Pages](https://img.shields.io/badge/GitHub%20Pages-%E7%9B%B4%E6%8E%A5%E6%89%98%E7%AE%A1-4c1d95?style=for-the-badge)](#-快速复现)
-[![Iterations](https://img.shields.io/badge/iterations-v1%20%E2%86%92%20v62-f59e0b?style=for-the-badge)](#-踩坑大全最有价值的部分)
+[![Iterations](https://img.shields.io/badge/iterations-v1%20%E2%86%92%20v87-f59e0b?style=for-the-badge)](#-踩坑大全最有价值的部分)
 [![License](https://img.shields.io/badge/license-MIT-16a34a?style=for-the-badge)](LICENSE)
 
 [**中文**](README.md) · [English](README.en.md)
@@ -22,7 +22,7 @@
 
 ## 📖 这是什么
 
-一份**可直接参考、可复现**的个人网站构建 skill —— 记录 [sushuqiong.github.io](https://sushuqiong.github.io/) 从 v1 迭代到 v62 的全过程。
+一份**可直接参考、可复现**的个人网站构建 skill —— 记录 [sushuqiong.github.io](https://sushuqiong.github.io/) 从 v1 迭代到 v87 的全过程。
 
 它回答三类问题：
 
@@ -128,6 +128,24 @@ for f in glob.glob("*.html") + glob.glob("*/*.html"):
 
 ---
 
+
+---
+
+## ✨ 动效体系（36 项，全部带无障碍保护）
+
+一次"让它更震撼"的集中迭代新增的效果，全部 `prefers-reduced-motion` 保护 + 低端设备自动降级：
+
+| 分组 | 效果 |
+|---|---|
+| **首屏氛围（9）** | 鼠标光晕跟随 · 星光拖尾 · 点击粒子爆散 · 标题错落浮现 · 元素依次浮现 · 副标题下划线 · 星空增强 · 星空闪烁 · 流星增强 |
+| **滚动叙事（9）** | 标题模糊消散 · 标题高光扫过 · 章节小地图（含序号）· 内容图片淡入 · 进度流光 · 视差纵深 · 粘性章节标题 · 波浪背景 · 章节分隔线 |
+| **交互质感（10）** | 按钮涟漪 · 卡片流光边框 · 卡片光泽斜扫 · 导航栏玻璃 · 唱片光晕 · 火箭发射动画 · 图片灯箱 · 自定义滚动条 · 文字选中样式 · 列表侧光 |
+| **全局氛围（8）** | 动态渐变背景 · 页面转场 · 主题过渡 · 加载光幕 · 论文列表滑入 · 宣言逐行揭示 · 数字弹性 · 性能自适应 |
+
+> 每项的**具体实现要点**（CSS 关键属性、JS 驱动方式、性能注意事项）见 [SKILL.md](SKILL.md) 的「三之二、动效体系扩展」章节。
+
+---
+
 ## 🐛 踩坑大全（最有价值的部分）
 
 **每一条都对应用户真实反馈过的现象。** 按时间倒序：
@@ -146,6 +164,9 @@ for f in glob.glob("*.html") + glob.glob("*/*.html"):
 | 10 | **宣言文字永空** | JS 清空 DOM 再逐字"打字"，链路卡住就再也不显示 | 文字静态写在 HTML，JS 只做增强 |
 | 11 | **子页面背景图消失** | 后加的 `background: transparent` 覆盖了各页差异化背景（同优先级后者赢） | 在文件末尾重新声明最终意图 |
 | 12 | **改了用户说"没变"** | 版本号没 bump → 浏览器/CDN 用旧文件 | 每次部署必须 bump `?vN` 并线上验证 |
+| 14 | **一半动效又是静默失效** | IIFE 前缺分号 → `setTimeout(...) is not a function`，其后的所有初始化全部中断 | IIFE 前统一加前置分号 `;`；先抓控制台错误 |
+| 15 | **本地验证"什么都没生效"** | 用 `file://` 打开站点，绝对路径资源（`/assets/site.js`）加载不到 → 所有 JS 静默不执行 | 静态站验证必须用 `http://127.0.0.1`；`file://` 会掩盖 JS 问题 |
+| 16 | **4 个批次被标记完成却没应用** | 幂等检查用了截断的 id（`"批次 1"` 匹配到已有的 `批次 1` 注释） | 幂等标记必须用完整唯一的字符串 |
 | 13 | **图片被误删** | 批量删"未引用"图前没 grep 引用 | 删前全量 grep；误删用 `git checkout --` 恢复 |
 
 ---
@@ -229,6 +250,6 @@ personal-website-craft/
 
 **把踩过的坑写下来，后来的人就不必再踩一遍。**
 
-<sub>本 skill 由网站作者与 AI 助手在 2026 年多轮迭代中共同沉淀 · 最后更新 v62</sub>
+<sub>本 skill 由网站作者与 AI 助手在 2026 年多轮迭代中共同沉淀 · 最后更新 v87</sub>
 
 </div>
