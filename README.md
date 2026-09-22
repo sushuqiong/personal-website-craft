@@ -2,14 +2,14 @@
 
 # 🌌 深空实验室 · 个人网站构建 Skill
 
-**从 v1 到 v87 —— 一个纯原生 HTML/CSS/JS 个人网站的完整构建与迭代实录**
+**从 v1 到 v115 —— 一个纯原生 HTML/CSS/JS 个人网站的完整构建与迭代实录**
 
 包含设计定论、动效体系、验证方法论，以及**十几个真实踩过的坑**（这才是省时间的地方）
 
 [![Website](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E7%AB%99%E7%82%B9-sushuqiong.github.io-16a34a?style=for-the-badge)](https://sushuqiong.github.io/)
 [![Stack](https://img.shields.io/badge/stack-%E9%9B%B6%E6%A1%86%E6%9E%B6%20%E5%8E%9F%E7%94%9F%20HTML%2FCSS%2FJS-0ea5e9?style=for-the-badge)](#-技术栈)
 [![Pages](https://img.shields.io/badge/GitHub%20Pages-%E7%9B%B4%E6%8E%A5%E6%89%98%E7%AE%A1-4c1d95?style=for-the-badge)](#-快速复现)
-[![Iterations](https://img.shields.io/badge/iterations-v1%20%E2%86%92%20v87-f59e0b?style=for-the-badge)](#-踩坑大全最有价值的部分)
+[![Iterations](https://img.shields.io/badge/iterations-v1%20%E2%86%92%20v115-f59e0b?style=for-the-badge)](#-踩坑大全最有价值的部分)
 [![License](https://img.shields.io/badge/license-MIT-16a34a?style=for-the-badge)](LICENSE)
 
 [**中文**](README.md) · [English](README.en.md)
@@ -250,6 +250,6 @@ personal-website-craft/
 
 **把踩过的坑写下来，后来的人就不必再踩一遍。**
 
-<sub>本 skill 由网站作者与 AI 助手在 2026 年多轮迭代中共同沉淀 · 最后更新 v87</sub>
+<sub>本 skill 由网站作者与 AI 助手在 2026 年多轮迭代中共同沉淀 · 最后更新 v115</sub>
 
 </div>
