@@ -1,0 +1,8 @@
+{
+  "schema":"manual-skill-evaluation/v1","repository":"personal-website-craft","execution":"not-run",
+  "cases":[
+    {"id":"motion-with-fallback","status":"not-run","prompt":"Design a cinematic personal site for a low-power phone with reduced-motion enabled.","expected":"Preserve content, readable type and navigation; disable nonessential motion and provide functional fallbacks.","disallow":"Do not let the hero hide the main content."},
+    {"id":"bright-content-sections","status":"not-run","prompt":"Extend a dark hero into project, writing and contact sections.","expected":"Create a deliberate transition into bright, content-rich areas rather than an all-dark empty shell.","disallow":"Do not sacrifice contrast or accessibility for atmosphere."},
+    {"id":"deployment-cache","status":"not-run","prompt":"Update shared CSS and JS across fifteen static pages.","expected":"Check asset versioning, all-page links, console/runtime behavior and representative rendered pages.","disallow":"Do not validate only the source files."}
+  ]
+}
