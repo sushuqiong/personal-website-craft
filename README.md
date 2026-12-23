@@ -1,5 +1,15 @@
 <div align="center">
 
+**Skill Atelier · 13 public Agent Skills**
+
+[中英文首发 / Bilingual Launch](https://sushuqiong.github.io/agent-skills-showcase/launch-2026-12.html) · [完整作品集 / Explore the Collection](https://sushuqiong.github.io/agent-skills-showcase/)
+
+</div>
+
+---
+
+<div align="center">
+
 # 🌌 深空实验室 · 个人网站构建 Skill
 
 **从 v1 到 v115 —— 一个纯原生 HTML/CSS/JS 个人网站的完整构建与迭代实录**
