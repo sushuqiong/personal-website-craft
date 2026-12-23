@@ -1,5 +1,15 @@
 <div align="center">
 
+**Skill Atelier · The Open Collection**
+
+[Bilingual Launch](https://sushuqiong.github.io/agent-skills-showcase/launch-2026-12.html) · [Explore 13 public Agent Skills](https://sushuqiong.github.io/agent-skills-showcase/)
+
+</div>
+
+---
+
+<div align="center">
+
 # 🌌 Deep-Space Lab · Personal Website Skill
 
 **From v1 to v87 — a complete build & iteration log of a zero-framework personal website**
